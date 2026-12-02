@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "phomo"
-version = "1.2.0+macmillan.2"
+version = "1.2.0+macmillan.3"
 description = "Python package and CLI utility to create photo mosaics."
 authors = ["Loic Coyle <loic.coyle@hotmail.fr>"]
 license = "MIT"
@@ -19,7 +19,7 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4"
-pillow = ">=10.0.1,<13"
+pillow = ">=10.0.1,<14"
 numpy = "^2.0.0"
 tqdm = "^4.60.0"
 matplotlib = "^3.4.1"
